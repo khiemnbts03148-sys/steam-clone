@@ -1,0 +1,9 @@
+target/
+build/
+test-output/
+.settings/
+.classpath
+.project
+*.war
+*.class
+.DS_Store	
