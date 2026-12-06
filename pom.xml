@@ -119,7 +119,7 @@
                         </goals>
                         <configuration>
                             <includes>
-                                <include>**/*SeleniumTest.java</include>
+                                <include>**/*SmokeTest.java</include>
                                 <include>**/*TestNGTest.java</include>
                             </includes>
                         </configuration>
